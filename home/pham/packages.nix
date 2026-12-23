@@ -6,6 +6,7 @@
     opencode
     discord
     keepassxc
+    fastfetch
     winetricks
     (epic-games-launcher.override {
       extraPkgs = pkgs: with pkgs; [
