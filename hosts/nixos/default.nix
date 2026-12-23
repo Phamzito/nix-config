@@ -17,6 +17,7 @@
     ../../modules/nixos/locale.nix
     ../../modules/nixos/nix.nix
     ../../modules/nixos/gaming.nix
+    ../../modules/nixos/performance.nix
     ../../modules/nixos/eac.nix
     ../../modules/nixos/printing.nix
     ../../modules/nixos/firefox.nix
