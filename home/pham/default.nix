@@ -4,6 +4,7 @@
   imports = [
     ./packages.nix
     ./programs
+    ./gaming
   ];
 
   home.username = "pham";
