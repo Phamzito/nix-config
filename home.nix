@@ -8,6 +8,7 @@
     kdePackages.kate
     opencode
     discord
+    keepassxc
   ];
 
   programs.git.enable = true;
