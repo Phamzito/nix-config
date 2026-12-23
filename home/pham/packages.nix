@@ -7,5 +7,6 @@
     discord
     keepassxc
     fastfetch
+    btop
   ];
 }
