@@ -2,6 +2,6 @@
 
 {
   home.packages = [
-    pkgs.wineWowPackages.stable
+    pkgs.wineWow64Packages.stable
   ];
 }
