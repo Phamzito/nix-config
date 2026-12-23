@@ -15,7 +15,6 @@
     ../../modules/nixos/users.nix
   ];
 
-  # Home Manager integrado en NixOS.
   home-manager = {
     useGlobalPkgs = true;
     useUserPackages = true;
