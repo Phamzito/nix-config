@@ -5,10 +5,11 @@
     ./hardware-configuration.nix
     inputs.nixos-hardware.nixosModules.common-cpu-amd
     inputs.nixos-hardware.nixosModules.common-cpu-amd-pstate
-    inputs.nixos-hardware.nixosModules.common-cpu-amd-zenpower
     inputs.nixos-hardware.nixosModules.common-gpu-amd
     inputs.nixos-hardware.nixosModules.common-pc
     inputs.nixos-hardware.nixosModules.common-pc-ssd
+    inputs.chaotic.nixosModules.cachyos-eac
+    inputs.chaotic.nixosModules.nyx-cache
     ../../modules/nixos/boot.nix
     ../../modules/nixos/desktop.nix
     ../../modules/nixos/audio.nix
@@ -16,6 +17,7 @@
     ../../modules/nixos/locale.nix
     ../../modules/nixos/nix.nix
     ../../modules/nixos/gaming.nix
+    ../../modules/nixos/eac.nix
     ../../modules/nixos/printing.nix
     ../../modules/nixos/firefox.nix
     ../../modules/nixos/users.nix
