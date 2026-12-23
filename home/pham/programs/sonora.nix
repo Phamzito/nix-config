@@ -1,0 +1,5 @@
+{ ... }:
+
+{
+  programs.sonora.enable = true;
+}
