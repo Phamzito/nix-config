@@ -6,6 +6,7 @@
     opencode
     discord
     keepassxc
+    winetricks
     (epic-games-launcher.override {
       extraPkgs = pkgs: with pkgs; [
         samba4 # ntlm_auth, netapi
