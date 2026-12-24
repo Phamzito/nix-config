@@ -8,5 +8,6 @@
     keepassxc
     fastfetch
     btop
+    snapshot
   ];
 }
