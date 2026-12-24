@@ -20,6 +20,7 @@
     ../../modules/nixos/performance.nix
     ../../modules/nixos/eac.nix
     ../../modules/nixos/printing.nix
+    ../../modules/nixos/flatpak.nix
     ../../modules/nixos/firefox.nix
     ../../modules/nixos/wheel.nix
     ../../modules/nixos/users.nix
